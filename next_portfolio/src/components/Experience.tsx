@@ -4,7 +4,7 @@ const experiences = [
     company: "Handshake AI, AfterQuery, Outlier, Ethara AI, remote",
     duration: "Apr to Nov 2026",
     points: [
-      "Handshake AI (Jul to Oct 2026): wrote generalist and STEM prompts for AI training.",
+      "Handshake AI (Jul to Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
       "AfterQuery (Nov 2026): wrote image-grounded STEM problems with worked derivations and ground truth.",
       "Outlier (Aug to Sep 2026): compared paired AI-generated audio answers to a prompt on multiple quality criteria.",
       "Ethara AI (Apr to May 2026): compared paired AI-generated images for a prompt on multiple quality criteria.",
