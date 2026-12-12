@@ -6,11 +6,11 @@ Shashank Singh is a final-year B.Tech Computer Science (Artificial Intelligence)
 
 ## Education and Training
 
-Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include Samsung Innovation Campus Artificial Intelligence, NIELIT industrial training, and AWS Fundamentals of ML and AI.
+Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow, with expected graduation in May 2027. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include Samsung Innovation Campus Artificial Intelligence, NIELIT industrial training, and AWS Fundamentals of ML and AI.
 
 ## Experience
 
-Since April 2026 Shashank has worked remotely as an AI trainer on coding, generalist and STEM projects. At Handshake AI (July 2026 to present) he writes coding prompts, reference solutions and tests in Python and C++ for RLHF, and multi-turn engineering prompts that need visual reasoning from technical diagrams. At AfterQuery (November 2026) he wrote image-grounded STEM problems with step-by-step derivations and ground truth. At Outlier (August to September 2026) he listened to two AI-generated audio answers to the same prompt and compared them on several quality criteria. At Ethara AI (April to May 2026) he did the same comparison for pairs of AI-generated images.
+Shashank worked remotely on AI training and evaluation projects between April and November 2026. At Handshake AI Fellowship (July to October 2026), he wrote STEM prompts, answers, worked golden solutions, and supporting references, and evaluated AI-generated responses on generalist projects. At AfterQuery (November 2026), he wrote image-grounded STEM problems with worked solutions and reference answers. At Outlier (August to September 2026), he evaluated AI-generated audio responses. At Ethara AI (April to May 2026), he evaluated AI-generated images.
 
 ## Skills
 
@@ -46,11 +46,11 @@ Hotseat is a spoken mock interview built with Next.js and TypeScript. It reads y
 
 ## CodeSync
 
-CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. GitHub: https://github.com/Shashank17singh/CodeSync. Live demo: https://codesync-team.vercel.app (Demo account: demo@codesync.dev / DemoPassword123!).
+CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. GitHub: https://github.com/Shashank17singh/CodeSync. Live demo: https://codesync-team.vercel.app.
 
 ## CampusMind
 
-CampusMind is an enterprise academic AI assistant and RAG platform deployed for the University of Lucknow across 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Live demo: https://campusmind-uol.vercel.app/ (Demo accounts: student@college.edu, faculty@college.edu, admin@college.edu / DemoPassword123!).
+CampusMind is an enterprise academic AI assistant and RAG platform deployed for the University of Lucknow across 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Live demo: https://campusmind-uol.vercel.app/.
 
 ## DPI Engine
 
@@ -66,7 +66,7 @@ UPI Mesh is an offline-first FastAPI backend for UPI-style transactions using RS
 
 ## TruthLens
 
-TruthLens is a multi-modal AI detection and forensic attribution platform designed for newsrooms, academic integrity, and intelligence analysis. It detects visual, acoustic, and text deepfakes with spatial Grad-CAM heatmaps, 2D Discrete Cosine Transform (DCT) radial spectral energy falloff, LFCC speech window timelines, and sentence burstiness metrics. Built with PyTorch, ONNX Runtime (CPU-first inference), FastAPI, Celery, React 18, and a Manifest V3 Chrome extension. It generates cryptographically tamper-evident PDF reports verifiable via HMAC-SHA256 signatures and public QR code endpoints. GitHub: https://github.com/Shashank17singh/TruthLens. Live demo: https://truthlens-forensic.vercel.app/ (Demo account: demo@truthlens.ai / DemoPassword123!).
+TruthLens is a multi-modal AI detection and forensic attribution platform designed for newsrooms, academic integrity, and intelligence analysis. It detects visual, acoustic, and text deepfakes with spatial Grad-CAM heatmaps, 2D Discrete Cosine Transform (DCT) radial spectral energy falloff, LFCC speech window timelines, and sentence burstiness metrics. Built with PyTorch, ONNX Runtime (CPU-first inference), FastAPI, Celery, React 18, and a Manifest V3 Chrome extension. It generates cryptographically tamper-evident PDF reports verifiable via HMAC-SHA256 signatures and public QR code endpoints. GitHub: https://github.com/Shashank17singh/TruthLens. Live demo: https://truthlens-forensic.vercel.app/.
 
 ## Learning Analytics Engine
 
