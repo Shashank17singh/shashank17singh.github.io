@@ -4,7 +4,7 @@ const experiences = [
     company: "Handshake AI Fellowship, AfterQuery, Ethara AI, remote",
     duration: "Apr to Nov 2026",
     points: [
-      "Handshake AI Fellowship (Jul to Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
+      "Handshake AI Fellowship (Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
       "AfterQuery (Nov 2026): wrote image-grounded STEM problems with worked derivations and ground truth.",
       "Ethara AI (Apr to May 2026): compared paired AI-generated images for a prompt on multiple quality criteria.",
     ],
