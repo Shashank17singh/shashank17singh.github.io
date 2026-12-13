@@ -4,9 +4,9 @@ const experiences = [
     company: "AfterQuery, Handshake AI Fellowship, Ethara AI, remote",
     duration: "Apr to Nov 2026",
     points: [
-      "AfterQuery (Nov 2026): wrote image-grounded STEM problems with worked derivations and ground truth.",
-      "Handshake AI Fellowship (Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
-      "Ethara AI (Apr to May 2026): compared paired AI-generated images for a prompt on multiple quality criteria.",
+      "AfterQuery (Nov 2026): wrote image-based problems for a STEM project and prepared worked derivations and reference answers.",
+      "Handshake AI Fellowship (Oct 2026): created prompts, reference answers, and worked solutions for STEM projects, and evaluated AI-generated responses on generalist projects.",
+      "Ethara AI (Apr to May 2026): compared AI-generated image pairs against shared prompts and multiple quality criteria on a generalist project.",
     ],
     tech: ["AI evaluation", "STEM problem writing"],
   },
