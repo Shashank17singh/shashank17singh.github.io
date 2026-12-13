@@ -1,11 +1,11 @@
 const experiences = [
   {
     role: "AI Trainer",
-    company: "Handshake AI Fellowship, AfterQuery, Ethara AI, remote",
+    company: "AfterQuery, Handshake AI Fellowship, Ethara AI, remote",
     duration: "Apr to Nov 2026",
     points: [
-      "Handshake AI Fellowship (Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
       "AfterQuery (Nov 2026): wrote image-grounded STEM problems with worked derivations and ground truth.",
+      "Handshake AI Fellowship (Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
       "Ethara AI (Apr to May 2026): compared paired AI-generated images for a prompt on multiple quality criteria.",
     ],
     tech: ["AI evaluation", "STEM problem writing"],
@@ -13,9 +13,9 @@ const experiences = [
 ];
 
 const certificates = [
-  { name: "Samsung Innovation Campus", what: "Artificial Intelligence certificate", href: "https://drive.google.com/file/d/1ki-rynCThSec0uBKHNF42doLZuCazLy6/view" },
-  { name: "NIELIT, Gorakhpur", what: "Industrial Training in Python Programming and Data Science", href: "https://drive.google.com/file/d/1kk1SUFNe4xAvoG1cc0OdTIEVkdTTp0H2/view" },
-  { name: "AWS Academy", what: "Fundamentals of ML and AI", href: "https://drive.google.com/file/d/1BIk7_Sc7RUaW5huU4AEgFMzN3jCe4OmH/view?usp=sharing" },
+  { name: "AWS Academy", what: "Fundamentals of Machine Learning and Artificial Intelligence", date: "June 2026", href: "https://drive.google.com/file/d/1BIk7_Sc7RUaW5huU4AEgFMzN3jCe4OmH/view" },
+  { name: "Samsung Innovation Campus", what: "Artificial Intelligence", date: "December 2025", href: "https://drive.google.com/file/d/1ki-rynCThSec0uBKHNF42doLZuCazLy6/view" },
+  { name: "NIELIT, Gorakhpur", what: "Industrial Training in Python Programming and Data Science", date: "June–July 2025", href: "https://drive.google.com/file/d/1kk1SUFNe4xAvoG1cc0OdTIEVkdTTp0H2/view" },
 ];
 
 export function Experience() {
@@ -45,7 +45,7 @@ export function Experience() {
               {certificates.map((cert) => (
                 <li key={cert.name} style={{ paddingBlock: "var(--space-md)" }}>
                   <a href={cert.href} target="_blank" rel="noopener noreferrer">{cert.name}</a>
-                  <p className="small muted">{cert.what}</p>
+                  <p className="small muted">{cert.what} · {cert.date}</p>
                 </li>
               ))}
             </ul>
