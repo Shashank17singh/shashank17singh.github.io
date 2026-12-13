@@ -1,12 +1,11 @@
 const experiences = [
   {
     role: "AI Trainer",
-    company: "Handshake AI Fellowship, AfterQuery, Outlier, Ethara AI, remote",
+    company: "Handshake AI Fellowship, AfterQuery, Ethara AI, remote",
     duration: "Apr to Nov 2026",
     points: [
       "Handshake AI Fellowship (Jul to Oct 2026): created STEM prompts and provided answers, detailed golden solutions, and supporting references. Evaluated AI-generated responses on generalist projects.",
       "AfterQuery (Nov 2026): wrote image-grounded STEM problems with worked derivations and ground truth.",
-      "Outlier (Aug to Sep 2026): compared paired AI-generated audio answers to a prompt on multiple quality criteria.",
       "Ethara AI (Apr to May 2026): compared paired AI-generated images for a prompt on multiple quality criteria.",
     ],
     tech: ["AI evaluation", "STEM problem writing"],
@@ -14,7 +13,7 @@ const experiences = [
 ];
 
 const certificates = [
-  { name: "Samsung Innovation Campus", what: "Artificial Intelligence certificate", href: "https://github.com/Shashank17singh/SIC-Project/blob/master/SIC%20Certificate.pdf" },
+  { name: "Samsung Innovation Campus", what: "Artificial Intelligence certificate", href: "https://drive.google.com/file/d/1ki-rynCThSec0uBKHNF42doLZuCazLy6/view" },
   { name: "NIELIT, Gorakhpur", what: "Industrial Training in Python Programming and Data Science", href: "https://drive.google.com/file/d/1kk1SUFNe4xAvoG1cc0OdTIEVkdTTp0H2/view" },
   { name: "AWS Academy", what: "Fundamentals of ML and AI", href: "https://drive.google.com/file/d/1BIk7_Sc7RUaW5huU4AEgFMzN3jCe4OmH/view?usp=sharing" },
 ];
