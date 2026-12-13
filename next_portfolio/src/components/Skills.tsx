@@ -1,13 +1,10 @@
 const skills = [
-  { category: "Languages", items: ["Python", "C++", "TypeScript", "SQL"] },
-  {
-    category: "AI and machine learning",
-    items: ["PyTorch", "ONNX Runtime", "Scikit-learn", "XGBoost", "LangChain", "LangGraph", "Hugging Face", "ChromaDB", "Qdrant", "pgvector", "Ollama", "Faster-Whisper", "OpenCV"],
-  },
-  { category: "Systems and backend", items: ["C++17", "Multithreading", "FastAPI", "Flask", "Celery", "REST APIs", "PostgreSQL", "Supabase", "Neon"] },
-  { category: "Cloud and DevOps", items: ["Docker", "AWS", "CI/CD", "GitHub Actions", "Nginx"] },
-  { category: "Architecture and security", items: ["Microservices", "Distributed systems", "TCP/UDP", "TLS/SNI", "Cryptography (RSA/AES)", "Zero-Trust"] },
-  { category: "Frontend and data", items: ["Next.js", "React", "Tailwind CSS", "Pandas", "NumPy"] },
+  { category: "Programming", items: ["Python", "TypeScript", "C++", "SQL"] },
+  { category: "Backend and databases", items: ["FastAPI", "Fastify", "PostgreSQL", "Redis", "REST APIs", "WebSockets"] },
+  { category: "Web development", items: ["React", "Next.js", "Monaco Editor", "Yjs", "Streamlit"] },
+  { category: "Machine learning and AI", items: ["XGBoost", "scikit-learn", "SHAP", "LangGraph", "Whisper", "Groq"] },
+  { category: "Development tools", items: ["Docker", "Git", "GitHub Actions", "pytest"] },
+  { category: "Systems and networking", items: ["C++17", "Multithreading", "libpcap", "TCP/UDP", "TLS/SNI"] },
 ];
 
 export function Skills() {
