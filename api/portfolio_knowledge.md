@@ -6,7 +6,7 @@ Shashank Singh is a final-year B.Tech Computer Science (Artificial Intelligence)
 
 ## Education and Training
 
-Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow, with expected graduation in May 2027. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include Samsung Innovation Campus Artificial Intelligence, NIELIT industrial training, and AWS Fundamentals of ML and AI.
+Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow, with expected graduation in May 2027. He completed Class X in 2020 and Class XII in 2022 at Einstein Public School in Pratapgarh, Uttar Pradesh. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include AWS Academy Fundamentals of Machine Learning and Artificial Intelligence (June 2026), Samsung Innovation Campus Artificial Intelligence (December 2025), and NIELIT industrial training in Python programming and data science (June–July 2025).
 
 ## Experience
 
