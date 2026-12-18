@@ -5,7 +5,7 @@ import { Navbar } from "@/components/navbar";
 export const metadata: Metadata = {
   metadataBase: new URL("https://shashank17singh.github.io"),
   title: "Shashank Singh | Systems & Applied AI Engineer",
-  description: "Shashank Singh builds C++ engines, Python backends and applied AI tools. Seven projects across systems, ML and full-stack, five of them live.",
+  description: "Shashank Singh builds C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Shashank Singh | Systems & Applied AI Engineer",
-    description: "C++ engines, Python backends and applied AI tools. Seven projects, five of them live.",
+    description: "C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
     url: "https://shashank17singh.github.io",
     siteName: "Shashank Singh Portfolio",
     images: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Shashank Singh | Systems & Applied AI Engineer",
-    description: "C++ engines, Python backends and applied AI tools. Seven projects, five of them live.",
+    description: "C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
     images: ["/work/hotseat.png"],
   },
 };

@@ -8,7 +8,6 @@ type Project = {
   live: boolean;
 };
 
-// One project per domain, strongest first. "Live" means a running deployment a visitor can open today.
 const projects: Project[] = [
   {
     title: "Agentic Fraud Sentinel",
@@ -23,7 +22,26 @@ const projects: Project[] = [
     description: "A browser code editor where a whole room types in one file, with live cursors, chat, history, sandboxed runs and an online judge.",
     tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
     github: "https://github.com/Shashank17singh/CodeSync",
-    demo: "https://codesync-team.vercel.app",
+    demo: "https://codesync-team.vercel.app/guest",
+    demoLabel: "Guest demo",
+    live: true,
+  },
+  {
+    title: "CampusMind",
+    description: "An assistant for college documents with cited answers and a study planner. In the guest demo, try a sample course question and checklist.",
+    tech: ["Python", "FastAPI", "LangGraph", "React", "PostgreSQL"],
+    github: "https://github.com/Shashank17singh/CampusMind",
+    demo: "https://campusmind-uol.vercel.app/demo",
+    demoLabel: "Guest demo",
+    live: true,
+  },
+  {
+    title: "Learning Analytics Engine",
+    description: "An assessment platform with adaptive quizzes and cohort analytics. In the guest demo, explore sample results and answer a practice question.",
+    tech: ["Python", "Streamlit", "PostgreSQL"],
+    github: "https://github.com/Shashank17singh/Learning-Analytics-Engine",
+    demo: "https://learning-analytics-engine.streamlit.app/?demo=1",
+    demoLabel: "Guest demo",
     live: true,
   },
   {
@@ -156,16 +174,16 @@ export function Projects() {
     <section id="projects" className="section">
       <div className="container">
         <div className="head">
-          <h2>Six projects, five of them live</h2>
+          <h2>Selected projects</h2>
         </div>
 
         <ul className="ruled">
           {projects.map((project) => (
             <li key={project.title} className="work-row">
               <h3 className="work-row__title">
-                <span className="project-badge" aria-hidden="true">
-                  {PROJECT_ICONS[project.title]}
-                </span>
+                {PROJECT_ICONS[project.title] && (
+                  <span className="project-badge" aria-hidden="true">{PROJECT_ICONS[project.title]}</span>
+                )}
                 <a href={project.github} target="_blank" rel="noopener noreferrer">{project.title}</a>
               </h3>
               <div>
@@ -176,7 +194,14 @@ export function Projects() {
                 <span className={project.live ? "tag tag--in" : "tag tag--out"}>{project.live ? "Live" : "Source"}</span>
                 <div className="work-row__links">
                   {project.demo && (
-                    <a href={project.demo} target="_blank" rel="noopener noreferrer">{project.demoLabel ?? "Live demo"}</a>
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${project.demoLabel ?? "Live demo"} for ${project.title}`}
+                    >
+                      {project.demoLabel ?? "Live demo"}
+                    </a>
                   )}
                 </div>
               </div>

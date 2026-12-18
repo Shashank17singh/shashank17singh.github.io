@@ -18,15 +18,13 @@ Programming: Python, C++, SQL, HTML, CSS, JavaScript, TypeScript, React, Next.js
 
 ## Projects Summary
 
-His portfolio features six projects, one per domain, in this order: Agentic Fraud Sentinel (machine learning), CodeSync (real-time full-stack), Hotseat (LLM apps), TruthLens (deep learning), UPI Mesh (security and payments) and DPI Engine (C++ systems). All but DPI Engine have live demos; DPI Engine links to an output screenshot. His other projects:
-- CampusMind (Campus assistant with cited answers from college documents)
+His portfolio features Agentic Fraud Sentinel, CodeSync, CampusMind, Learning Analytics Engine, Hotseat, TruthLens, UPI Mesh and DPI Engine. CodeSync, CampusMind and Learning Analytics Engine have demos that anyone can use without signing in. DPI Engine links to an output screenshot. More projects in his GitHub repositories include the following.
 - TruthLens (Multi-modal deepfake detection and explainability evidence platform)
 - Code Sentinel (Evidence-based integrity triage system for coding assessments)
 - Customer Churn Prediction (Interactive telecom churn predictor with an ANN classifier)
 - DPI Engine (Deep packet inspection in C++)
 - Your Own AI Vector Database (Local RAG pipeline & HNSW/KD-Tree)
 - UPI Mesh (Offline-first FastAPI transaction backend)
-- Learning Analytics Engine (Custom assessments from PDFs using RAG)
 - Restaurant Agent (Stateful AI ordering system)
 - YouTube Scrapper (Multi-playlist RAG system)
 - Agentic JobHunt (Automated job discovery)
@@ -46,11 +44,11 @@ Hotseat is a spoken mock interview built with Next.js and TypeScript. It reads y
 
 ## CodeSync
 
-CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. GitHub: https://github.com/Shashank17singh/CodeSync. Live demo: https://codesync-team.vercel.app.
+CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. GitHub: https://github.com/Shashank17singh/CodeSync. Visitors can [create or join a guest room](https://codesync-team.vercel.app/guest) without signing in.
 
 ## CampusMind
 
-CampusMind is an enterprise academic AI assistant and RAG platform deployed for the University of Lucknow across 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Live demo: https://campusmind-uol.vercel.app/.
+CampusMind is an enterprise academic AI assistant and RAG platform deployed for the University of Lucknow across 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Visitors can try the sample course chat and planner in the [guest demo](https://campusmind-uol.vercel.app/demo).
 
 ## DPI Engine
 
@@ -70,7 +68,7 @@ TruthLens is a multi-modal AI detection and forensic attribution platform design
 
 ## Learning Analytics Engine
 
-Learning Analytics Engine generates custom assessments from uploaded PDFs with retrieval-augmented generation across Gemini, OpenAI, Groq, and Anthropic. It includes predictive student analytics and Supabase-backed telemetry. GitHub: https://github.com/Shashank17singh/Learning-Analytics-Engine. Live demo: https://learning-analytics-engine.streamlit.app/.
+Learning Analytics Engine generates custom assessments from uploaded PDFs with retrieval-augmented generation across Gemini, OpenAI, Groq, and Anthropic. It includes predictive student analytics and Supabase-backed telemetry. GitHub: https://github.com/Shashank17singh/Learning-Analytics-Engine. The [guest demo](https://learning-analytics-engine.streamlit.app/?demo=1) shows sample cohort results and includes a practice question.
 
 ## Restaurant Agent
 
