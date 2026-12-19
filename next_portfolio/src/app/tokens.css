@@ -14,30 +14,30 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --color-error: oklch(52% 0.19 27);
-  --color-success: oklch(50% 0.12 150);
-  --color-paper: oklch(100% 0 0);
-  --color-paper-2: oklch(98.4% 0.003 248);
-  --color-paper-3: oklch(96.8% 0.007 248);
-  --color-ink: oklch(20.8% 0.042 266);
-  --color-ink-2: oklch(37.2% 0.044 257);
-  --color-muted: oklch(55.4% 0.046 257);
-  --color-rule: oklch(92.9% 0.013 255);
-  --color-rule-2: oklch(96.8% 0.007 248);
-  --color-accent: oklch(54.6% 0.245 263);
-  --color-accent-ink: oklch(100% 0 0);
-  --color-accent-soft: oklch(97% 0.014 255);
-  --color-accent-soft-ink: oklch(42.4% 0.199 266);
-  --color-focus: oklch(54.6% 0.245 263);
+  --color-error: light-dark(oklch(52% 0.19 27), oklch(70% 0.16 27));
+  --color-success: light-dark(oklch(50% 0.12 150), oklch(72% 0.13 150));
+  --color-paper: light-dark(oklch(100% 0 0), oklch(15% 0 0));
+  --color-paper-2: light-dark(oklch(98.4% 0.003 248), oklch(19% 0 0));
+  --color-paper-3: light-dark(oklch(96.8% 0.007 248), oklch(25% 0 0));
+  --color-ink: light-dark(oklch(20.8% 0.042 266), oklch(96% 0 0));
+  --color-ink-2: light-dark(oklch(37.2% 0.044 257), oklch(86% 0 0));
+  --color-muted: light-dark(oklch(55.4% 0.046 257), oklch(71% 0 0));
+  --color-rule: light-dark(oklch(92.9% 0.013 255), oklch(29% 0 0));
+  --color-rule-2: light-dark(oklch(96.8% 0.007 248), oklch(23% 0 0));
+  --color-accent: light-dark(oklch(54.6% 0.245 263), oklch(70.7% 0.165 255));
+  --color-accent-ink: light-dark(oklch(100% 0 0), oklch(15% 0 0));
+  --color-accent-soft: light-dark(oklch(97% 0.014 255), oklch(28% 0.08 262));
+  --color-accent-soft-ink: light-dark(oklch(42.4% 0.199 266), oklch(88.2% 0.059 254));
+  --color-focus: light-dark(oklch(54.6% 0.245 263), oklch(70.7% 0.165 255));
   --font-display: "Epilogue", ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-display);
   --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
   --radius-card: 12px;
   --radius-pill: 999px;
-  --shadow-card: 0 20px 40px oklch(20.8% 0.042 266 / 0.14);
+  --shadow-card: 0 20px 40px light-dark(oklch(20.8% 0.042 266 / 0.14), oklch(0% 0 0 / 0.5));
   --tracking-display: -0.04em;
 }
-/* Self-hosted under the SIL Open Font License (public/fonts/OFL-*.txt), so the build needs no font service. */
+/* Self-hosted under the SIL Open Font License (public/fonts/OFL.txt), so the build needs no font service. */
 @font-face { font-family: "Epilogue"; src: url("/fonts/epilogue-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Epilogue"; src: url("/fonts/epilogue-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Epilogue"; src: url("/fonts/epilogue-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
@@ -74,46 +74,9 @@
   --rule-hair: 1px;
   --display-weight: 700;
 }
-/* Dark: an explicit choice wins; otherwise follow the system. Keep both blocks identical. */
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --color-error: oklch(70% 0.16 27);
-  --color-success: oklch(72% 0.13 150);
-  --color-paper: oklch(15% 0 0);
-  --color-paper-2: oklch(19% 0 0);
-  --color-paper-3: oklch(25% 0 0);
-  --color-ink: oklch(96% 0 0);
-  --color-ink-2: oklch(86% 0 0);
-  --color-muted: oklch(71% 0 0);
-  --color-rule: oklch(29% 0 0);
-  --color-rule-2: oklch(23% 0 0);
-  --color-accent: oklch(70.7% 0.165 255);
-  --color-accent-ink: oklch(15% 0 0);
-  --color-accent-soft: oklch(28% 0.08 262);
-  --color-accent-soft-ink: oklch(88.2% 0.059 254);
-  --color-focus: oklch(70.7% 0.165 255);
-  --shadow-card: 0 20px 40px oklch(0% 0 0 / 0.5);
-}
+:root[data-theme="dark"] { color-scheme: dark; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --color-error: oklch(70% 0.16 27);
-    --color-success: oklch(72% 0.13 150);
-    --color-paper: oklch(15% 0 0);
-    --color-paper-2: oklch(19% 0 0);
-    --color-paper-3: oklch(25% 0 0);
-    --color-ink: oklch(96% 0 0);
-    --color-ink-2: oklch(86% 0 0);
-    --color-muted: oklch(71% 0 0);
-    --color-rule: oklch(29% 0 0);
-    --color-rule-2: oklch(23% 0 0);
-    --color-accent: oklch(70.7% 0.165 255);
-    --color-accent-ink: oklch(15% 0 0);
-    --color-accent-soft: oklch(28% 0.08 262);
-    --color-accent-soft-ink: oklch(88.2% 0.059 254);
-    --color-focus: oklch(70.7% 0.165 255);
-    --shadow-card: 0 20px 40px oklch(0% 0 0 / 0.5);
-  }
+  :root:not([data-theme="light"]) { color-scheme: dark; }
 }
 @media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
 @media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
