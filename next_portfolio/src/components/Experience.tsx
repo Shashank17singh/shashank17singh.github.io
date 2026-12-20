@@ -18,7 +18,7 @@ const experiences = [
     ],
   },
   {
-    role: "AI Image Evaluation",
+    role: "AI Evaluator · Generalist",
     company: "Ethara AI · Remote",
     duration: "April – May 2026",
     points: [

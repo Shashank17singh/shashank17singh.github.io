@@ -18,7 +18,7 @@ export default function Home() {
               <p className="lead">Final-year B.Tech CSE (AI) student building applied AI, data-driven backends and real-time applications.</p>
               <div className="actions">
                 <a href="#projects" className="btn btn--primary">View work</a>
-                <a href="https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view" target="_blank" rel="noopener noreferrer" className="btn">View résumé</a>
+                <a href="https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view" target="_blank" rel="noopener noreferrer" className="btn">Resume</a>
               </div>
             </div>
             <figure className="shot">

@@ -123,7 +123,6 @@ export function Projects() {
               <div className="work-row__side">
                 <span className={project.live ? "tag tag--in" : "tag tag--out"}>{project.live ? "Live" : "Source"}</span>
                 <div className="work-row__links">
-                  <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`Source code for ${project.title}`}>Source</a>
                   {project.demo && (
                     <a
                       href={project.demo}

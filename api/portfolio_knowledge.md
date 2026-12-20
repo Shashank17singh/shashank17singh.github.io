@@ -10,7 +10,7 @@ Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the Un
 
 ## Experience
 
-Shashank worked remotely on AI training and evaluation projects between April and November 2026. At Handshake AI Fellowship (October 2026), he wrote STEM prompts, answers, worked golden solutions, and supporting references, and evaluated AI-generated responses on generalist projects. At AfterQuery (November 2026), he wrote image-grounded STEM problems with worked solutions and reference answers. At Ethara AI (April to May 2026), he worked on a generalist project, comparing pairs of AI-generated images against the same prompt using multiple quality criteria.
+Shashank worked remotely on AI training and evaluation projects between April and November 2026. At Handshake AI Fellowship (October 2026), he wrote STEM prompts, answers, worked golden solutions, and supporting references, and evaluated AI-generated responses on generalist projects. At AfterQuery (November 2026), he wrote image-grounded STEM problems with worked solutions and reference answers. At Ethara AI (April to May 2026), he worked as a generalist AI evaluator on preference evaluation tasks, comparing pairs of AI-generated images against the same prompt using consistent quality and prompt-adherence criteria.
 
 ## Skills
 
