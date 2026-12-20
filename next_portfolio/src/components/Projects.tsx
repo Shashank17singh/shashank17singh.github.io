@@ -19,7 +19,7 @@ const projects: Project[] = [
   },
   {
     title: "TruthLens",
-    description: "Multimodal AI-content detection for images, audio and text, with Grad-CAM and frequency analysis, ONNX inference and tamper-evident PDF reports. Demo account details are in the repository.",
+    description: "Multimodal AI-content detection for images, audio and text, with Grad-CAM and frequency analysis, ONNX inference and tamper-evident PDF reports. Use Instant Demo to explore without signing up.",
     tech: ["PyTorch", "ONNX Runtime", "FastAPI", "React", "TypeScript", "Celery"],
     github: "https://github.com/Shashank17singh/TruthLens",
     demo: "https://truthlens-forensic.vercel.app/",
@@ -117,7 +117,7 @@ export function Projects() {
                 <a href={project.github} target="_blank" rel="noopener noreferrer">{project.title}</a>
               </h3>
               <div>
-                <p className="work-row__what">{project.description}</p>
+                <p className="work-row__what">{project.description}{project.title === "TruthLens" && <> If the model host is asleep, <a href="https://huggingface.co/spaces/shashank17singh/TruthLens" target="_blank" rel="noopener noreferrer">wake it here</a> before retrying.</>}</p>
                 <p className="work-row__stack">{project.tech.join(", ")}</p>
               </div>
               <div className="work-row__side">
