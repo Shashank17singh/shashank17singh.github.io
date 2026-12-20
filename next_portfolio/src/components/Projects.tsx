@@ -158,6 +158,24 @@ const PROJECT_ICONS: Record<string, React.ReactNode> = {
       <path d="M11 10L5.5 16L11 22M21 10L26.5 16L21 22M18 9L14 23" stroke="#d29a3c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   ),
+  CampusMind: (
+    <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="7" fill="#141020" />
+      <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" stroke="rgba(167,139,250,0.25)" strokeWidth="1.5" />
+      <path d="M6.5 12L16 7.5L25.5 12L16 16.5L6.5 12Z" stroke="#a78bfa" strokeWidth="2" strokeLinejoin="round" />
+      <path d="M10 14V20C13.5 23 18.5 23 22 20V14M25.5 12V19" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  "Learning Analytics Engine": (
+    <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="7" fill="#0b1920" />
+      <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" stroke="rgba(45,212,191,0.25)" strokeWidth="1.5" />
+      <path d="M7.5 7.5V24.5H25" stroke="#2dd4bf" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="11" y="17" width="3.5" height="4.5" rx="0.7" fill="#2dd4bf" />
+      <rect x="16" y="12.5" width="3.5" height="9" rx="0.7" fill="#2dd4bf" />
+      <rect x="21" y="8" width="3.5" height="13.5" rx="0.7" fill="#2dd4bf" />
+    </svg>
+  ),
   "DPI Engine": (
     <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect width="32" height="32" rx="7" fill="#0c1524" />
