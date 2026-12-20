@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "Shashank Singh Portfolio",
     images: [
       {
-        url: "/work/hotseat.png",
+        url: "/work/truthlens.png",
         width: 2880,
         height: 1800,
         alt: "Shashank Singh Portfolio - Featured Projects",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shashank Singh | Systems & Applied AI Engineer",
     description: "C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
-    images: ["/work/hotseat.png"],
+    images: ["/work/truthlens.png"],
   },
 };
 

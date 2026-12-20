@@ -18,7 +18,7 @@ Programming: Python, C++, SQL, HTML, CSS, JavaScript, TypeScript, React, Next.js
 
 ## Projects Summary
 
-His portfolio features Agentic Fraud Sentinel, CodeSync, CampusMind, Learning Analytics Engine, Hotseat, TruthLens, UPI Mesh and DPI Engine. CodeSync, CampusMind and Learning Analytics Engine have demos that anyone can use without signing in. DPI Engine links to an output screenshot. More projects in his GitHub repositories include the following.
+His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens, CodeSync, CampusMind, and Learning Analytics Engine. CodeSync, CampusMind and Learning Analytics Engine have guest demos that visitors can use without signing in. Other projects listed below are additional GitHub repositories, not featured projects on the portfolio.
 - TruthLens (Multi-modal deepfake detection and explainability evidence platform)
 - Code Sentinel (Evidence-based integrity triage system for coding assessments)
 - Customer Churn Prediction (Interactive telecom churn predictor with an ANN classifier)

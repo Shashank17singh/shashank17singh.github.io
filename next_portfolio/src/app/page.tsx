@@ -22,16 +22,16 @@ export default function Home() {
               </div>
             </div>
             <figure className="shot">
-              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="Hotseat's live home page, the mock interview he built">
+              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="TruthLens forensic platform with multi-modal inspection and explainability evidence">
                 <img
-                  src="/work/hotseat.png"
+                  src="/work/truthlens.png"
                   width={2880}
                   height={1800}
-                  alt="Hotseat's home page, a spoken mock interview built from your resume"
+                  alt="TruthLens forensic platform showing deepfake detection results and explainability evidence"
                   fetchPriority="high"
                 />
               </div>
-              <figcaption className="caption">Hotseat, live on Vercel: a spoken mock interview built from your resume.</figcaption>
+              <figcaption className="caption">TruthLens, live on Vercel: multi-modal deepfake detection with explainability and signed audit reports.</figcaption>
             </figure>
           </div>
         </section>
