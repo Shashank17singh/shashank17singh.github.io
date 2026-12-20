@@ -4,8 +4,8 @@ import { Navbar } from "@/components/navbar";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shashank17singh.github.io"),
-  title: "Shashank Singh | Systems & Applied AI Engineer",
-  description: "Shashank Singh builds C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
+  title: "Shashank Singh | Applied AI & Software Engineering",
+  description: "Final-year B.Tech CSE (AI) student at the University of Lucknow. Explore applied AI, backend and real-time software projects.",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Shashank Singh | Systems & Applied AI Engineer",
-    description: "C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
+    title: "Shashank Singh | Applied AI & Software Engineering",
+    description: "Applied AI, backend engineering and real-time software projects. Explore demos and source code.",
     url: "https://shashank17singh.github.io",
     siteName: "Shashank Singh Portfolio",
     images: [
@@ -24,16 +24,16 @@ export const metadata: Metadata = {
         url: "/work/truthlens.png",
         width: 2880,
         height: 1800,
-        alt: "Shashank Singh Portfolio - Featured Projects",
+        alt: "TruthLens multimodal AI forensics dashboard",
       },
     ],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shashank Singh | Systems & Applied AI Engineer",
-    description: "C++ engines, Python backends and applied AI tools. Explore project demos and source code.",
+    title: "Shashank Singh | Applied AI & Software Engineering",
+    description: "Applied AI, backend engineering and real-time software projects. Explore demos and source code.",
     images: ["/work/truthlens.png"],
   },
 };

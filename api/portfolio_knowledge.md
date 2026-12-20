@@ -2,11 +2,11 @@
 
 ## Profile
 
-Shashank Singh is a final-year B.Tech Computer Science (Artificial Intelligence) student at the University of Lucknow. He focuses on high-performance systems engineering, applied cryptography, systems programming, backend infrastructure, vector databases, and deploying machine-learning models as web APIs with FastAPI, Docker, and AWS. He is actively pursuing software engineering and data science opportunities.
+Shashank Singh is a final-year B.Tech Computer Science and Engineering (AI) student at the University of Lucknow, graduating in May 2027. His focus is applied machine learning, AI agents, backend development, real-time web applications and data analytics. He is exploring graduate opportunities in software engineering, AI/ML and data science.
 
 ## Education and Training
 
-Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow, with expected graduation in May 2027. He completed Class X in 2020 and Class XII in 2022 at Einstein Public School in Pratapgarh, Uttar Pradesh. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include AWS Academy Fundamentals of Machine Learning and Artificial Intelligence (June 2026), Samsung Innovation Campus Artificial Intelligence (December 2025), and NIELIT industrial training in Python programming and data science (June–July 2025).
+Shashank is pursuing B.Tech Computer Science (Artificial Intelligence) at the University of Lucknow, with expected graduation in May 2027. He began B.Tech in October 2023. He completed Class X in 2020 and Class XII in 2022 at Einstein Public School in Pratapgarh, Uttar Pradesh. He completed a 60-hour NIELIT Gorakhpur industrial training in Python, NumPy, Pandas, Matplotlib, and introductory machine learning from June to July 2025. His credentials include AWS Training & Certification Fundamentals of Machine Learning and Artificial Intelligence (June 2026), Samsung Innovation Campus Artificial Intelligence (October–December 2025), and NIELIT industrial training in Python programming and data science (June–July 2025).
 
 ## Experience
 
@@ -14,12 +14,12 @@ Shashank worked remotely on AI training and evaluation projects between April an
 
 ## Skills
 
-Programming: Python, C++, SQL, HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, and Framer Motion. AI and ML: Scikit-learn, XGBoost, Random Forest, RAG, LangChain, LangGraph, ChromaDB, Ollama, OpenCV, and MediaPipe. Systems and security: C++17, multithreading, libpcap, TCP/UDP, TLS/SNI, HNSW, KD-Tree, RSA-2048, AES-256-GCM, zero-trust, idempotency, and MITM protection. Backend and cloud: Flask, FastAPI, REST APIs, PostgreSQL, Supabase, SQLite, SQLAlchemy, Docker, Nginx, AWS, GitHub Actions, Git, Vercel, and Streamlit.
+Programming: Python, SQL, TypeScript, C++. Machine learning and AI: PyTorch, scikit-learn, XGBoost, SHAP, ONNX Runtime, LangGraph, LangChain. Data: PostgreSQL, Supabase, Redis, Qdrant, SQLite, Pandas, NumPy, Matplotlib and Excel. Backend and APIs: FastAPI, Flask, Fastify, REST APIs, WebSockets and Celery. Web: React, Next.js, Streamlit, Monaco and Yjs. Tools: Docker, Git, GitHub Actions, AWS, Vercel, Render and pytest.
 
 ## Projects Summary
 
 His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens, CodeSync, CampusMind, and Learning Analytics Engine. CodeSync, CampusMind and Learning Analytics Engine have guest demos that visitors can use without signing in. Other projects listed below are additional GitHub repositories, not featured projects on the portfolio.
-- TruthLens (Multi-modal deepfake detection and explainability evidence platform)
+- Hotseat (Voice-based mock interviews)
 - Code Sentinel (Evidence-based integrity triage system for coding assessments)
 - Customer Churn Prediction (Interactive telecom churn predictor with an ANN classifier)
 - DPI Engine (Deep packet inspection in C++)
@@ -29,7 +29,6 @@ His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens
 - YouTube Scrapper (Multi-playlist RAG system)
 - Agentic JobHunt (Automated job discovery)
 - Hire Me AI (Resume parsing and recruiter chatbot)
-- Agentic Fraud Sentinel (Financial fraud detection)
 - Conversational RAG Chatbot (Multi-turn PDF chat)
 - AI Resume Screener (Automated resume scoring)
 - Home Price Suite (End-to-end ML REST API)
@@ -48,7 +47,7 @@ CodeSync is a browser code editor where a whole room types in one file at once, 
 
 ## CampusMind
 
-CampusMind is an enterprise academic AI assistant and RAG platform deployed for the University of Lucknow across 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Visitors can try the sample course chat and planner in the [guest demo](https://campusmind-uol.vercel.app/demo).
+CampusMind is an enterprise academic AI assistant and RAG platform built around University of Lucknow document collections covering 7 faculties and 60+ departments. It answers questions from official university documents with citations, and plans study schedules and reminders through specialized LangGraph agents. Built with Python, FastAPI, LangGraph, React, Supabase PostgreSQL 17 (pgvector), and Qdrant. GitHub: https://github.com/Shashank17singh/CampusMind. Visitors can try the sample course chat and planner in the [guest demo](https://campusmind-uol.vercel.app/demo).
 
 ## DPI Engine
 
@@ -64,11 +63,11 @@ UPI Mesh is an offline-first FastAPI backend for UPI-style transactions using RS
 
 ## TruthLens
 
-TruthLens is a multi-modal AI detection and forensic attribution platform designed for newsrooms, academic integrity, and intelligence analysis. It detects visual, acoustic, and text deepfakes with spatial Grad-CAM heatmaps, 2D Discrete Cosine Transform (DCT) radial spectral energy falloff, LFCC speech window timelines, and sentence burstiness metrics. Built with PyTorch, ONNX Runtime (CPU-first inference), FastAPI, Celery, React 18, and a Manifest V3 Chrome extension. It generates cryptographically tamper-evident PDF reports verifiable via HMAC-SHA256 signatures and public QR code endpoints. GitHub: https://github.com/Shashank17singh/TruthLens. Live demo: https://truthlens-forensic.vercel.app/.
+TruthLens is a multimodal AI detection and forensic analysis platform. Detection scores are signals, not proof of manipulation or authorship. It analyzes images, speech and text using models including ConvNeXt/DCT, wav2vec 2.0 and a RoBERTa/statistics ensemble, with explainability tools such as Grad-CAM heatmaps and frequency spectra. The served image model reports 0.981 AUC on the GenImage test split, but performance drops on unseen generators; the text detector can falsely flag non-native writing. Built with PyTorch, ONNX Runtime (CPU-first inference), FastAPI, Celery, React 18, and a Manifest V3 Chrome extension. It generates cryptographically tamper-evident PDF reports verifiable via HMAC-SHA256 signatures and public QR code endpoints. GitHub: https://github.com/Shashank17singh/TruthLens. Live demo: https://truthlens-forensic.vercel.app/. Demo account instructions are in its GitHub README.
 
 ## Learning Analytics Engine
 
-Learning Analytics Engine generates custom assessments from uploaded PDFs with retrieval-augmented generation across Gemini, OpenAI, Groq, and Anthropic. It includes predictive student analytics and Supabase-backed telemetry. GitHub: https://github.com/Shashank17singh/Learning-Analytics-Engine. The [guest demo](https://learning-analytics-engine.streamlit.app/?demo=1) shows sample cohort results and includes a practice question.
+Learning Analytics Engine generates practice assessments from topics and extracted PDF text using Gemini, OpenAI, Groq or Anthropic. It has timed placement practice for 13 companies, configurable aptitude, technical, coding, system design and HR sections, cohort dashboards, predictive student analytics and Supabase PostgreSQL telemetry. GitHub: https://github.com/Shashank17singh/Learning-Analytics-Engine. The [guest demo](https://learning-analytics-engine.streamlit.app/?demo=1) shows sample cohort results and includes a practice question.
 
 ## Restaurant Agent
 
@@ -88,7 +87,7 @@ Hire Me AI is a FastAPI application that parses PDF resumes into Pydantic schema
 
 ## Agentic Fraud Sentinel
 
-Agentic Fraud Sentinel is a card fraud-detection system trained on the IEEE-CIS dataset (590K real transactions). An Optuna-tuned XGBoost model with a chronological split and SMOTE on training rows scores 0.8875 ROC-AUC and 0.5110 PR-AUC on later, unseen transactions, catching 47% of fraud at 55% precision. A LangGraph workflow explains each score with SHAP, applies policy rules and pauses risky cases for an analyst to approve or deny. The FastAPI service tracks drift, latency and live precision and recall from outcome feedback; replaying 1,000 real labelled transactions gave 50% precision and 40% recall. GitHub: https://github.com/Shashank17singh/Agentic-Fraud-Sentinel. Live demo: https://agentic-fraud-sentinel.streamlit.app/.
+Agentic Fraud Sentinel is a card fraud-detection system trained on the IEEE-CIS dataset (590K real transactions). An Optuna-tuned XGBoost model with a chronological split and SMOTE on training rows scores 0.8875 ROC-AUC and 0.5110 PR-AUC on later, unseen transactions, catching 47% of fraud at 55% precision. A LangGraph workflow explains each score with SHAP, applies policy rules and pauses risky cases for an analyst to approve or deny. The FastAPI service tracks drift, latency and live precision and recall from outcome feedback; replaying 1,000 real labelled transactions gave 50% precision and 40% recall. The dashboard also includes a TF-IDF/logistic-regression news screener that evaluates writing style, not factual truth. GitHub: https://github.com/Shashank17singh/Agentic-Fraud-Sentinel. Live demo: https://agentic-fraud-sentinel.streamlit.app/.
 
 ## Conversational RAG Chatbot
 

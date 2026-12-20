@@ -11,7 +11,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "Agentic Fraud Sentinel",
-    description: "Card fraud detection on 590K real transactions: a tuned XGBoost model, SHAP reasons for every score, and a LangGraph flow that pauses risky cases for an analyst.",
+    description: "Card fraud detection trained on 590,540 IEEE-CIS transactions. Achieved 0.8875 ROC-AUC on a chronological holdout, with SHAP explanations, LangGraph analyst review and live monitoring. Includes news screening.",
     tech: ["Python", "XGBoost", "LangGraph", "SHAP", "FastAPI", "Docker"],
     github: "https://github.com/Shashank17singh/Agentic-Fraud-Sentinel",
     demo: "https://agentic-fraud-sentinel.streamlit.app/",
@@ -19,7 +19,7 @@ const projects: Project[] = [
   },
   {
     title: "TruthLens",
-    description: "A multi-modal deepfake detection platform explaining visual, acoustic and text manipulations with Grad-CAM heatmaps, DCT spectra and HMAC-SHA256 signed PDF audit trails.",
+    description: "Multimodal AI-content detection for images, audio and text, with Grad-CAM and frequency analysis, ONNX inference and tamper-evident PDF reports. Demo account details are in the repository.",
     tech: ["PyTorch", "ONNX Runtime", "FastAPI", "React", "TypeScript", "Celery"],
     github: "https://github.com/Shashank17singh/TruthLens",
     demo: "https://truthlens-forensic.vercel.app/",
@@ -27,7 +27,7 @@ const projects: Project[] = [
   },
   {
     title: "CodeSync",
-    description: "A browser code editor where a whole room types in one file, with live cursors, chat, history, sandboxed runs and an online judge.",
+    description: "A browser-based collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection, version history, AI review, sandboxed code execution and an online judge.",
     tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
     github: "https://github.com/Shashank17singh/CodeSync",
     demo: "https://codesync-team.vercel.app/guest",
@@ -36,8 +36,8 @@ const projects: Project[] = [
   },
   {
     title: "CampusMind",
-    description: "An assistant for college documents with cited answers and a study planner. In the guest demo, try a sample course question and checklist.",
-    tech: ["Python", "FastAPI", "LangGraph", "React", "PostgreSQL"],
+    description: "A multi-agent academic assistant for university documents with cited RAG answers, hybrid search, study planning, reminders and document summarization. Explore the sample course in guest mode.",
+    tech: ["Python", "FastAPI", "LangGraph", "React", "Supabase", "Qdrant"],
     github: "https://github.com/Shashank17singh/CampusMind",
     demo: "https://campusmind-uol.vercel.app/demo",
     demoLabel: "Guest demo",
@@ -45,8 +45,8 @@ const projects: Project[] = [
   },
   {
     title: "Learning Analytics Engine",
-    description: "An assessment platform with adaptive quizzes and cohort analytics. In the guest demo, explore sample results and answer a practice question.",
-    tech: ["Python", "Streamlit", "PostgreSQL"],
+    description: "AI-assisted assessments, company-specific placement practice and cohort analytics. Stores quiz telemetry in Supabase PostgreSQL and analyzes scores, timing and mastery with Pandas and scikit-learn.",
+    tech: ["Python", "Streamlit", "Supabase", "PostgreSQL", "Pandas", "scikit-learn"],
     github: "https://github.com/Shashank17singh/Learning-Analytics-Engine",
     demo: "https://learning-analytics-engine.streamlit.app/?demo=1",
     demoLabel: "Guest demo",
@@ -123,6 +123,7 @@ export function Projects() {
               <div className="work-row__side">
                 <span className={project.live ? "tag tag--in" : "tag tag--out"}>{project.live ? "Live" : "Source"}</span>
                 <div className="work-row__links">
+                  <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`Source code for ${project.title}`}>Source</a>
                   {project.demo && (
                     <a
                       href={project.demo}
@@ -138,7 +139,6 @@ export function Projects() {
             </li>
           ))}
         </ul>
-
       </div>
     </section>
   );

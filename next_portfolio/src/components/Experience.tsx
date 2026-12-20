@@ -1,20 +1,36 @@
 const experiences = [
   {
-    role: "AI Trainer",
-    company: "AfterQuery, Handshake AI Fellowship, Ethara AI, remote",
-    duration: "Apr to Nov 2026",
+    role: "AI Trainer · STEM",
+    company: "AfterQuery · Remote",
+    duration: "November 2026",
     points: [
-      "AfterQuery (Nov 2026): wrote image-based problems for a STEM project and prepared worked derivations and reference answers.",
-      "Handshake AI Fellowship (Oct 2026): created prompts, reference answers, and worked solutions for STEM projects, and evaluated AI-generated responses on generalist projects.",
-      "Ethara AI (Apr to May 2026): compared AI-generated image pairs against shared prompts and multiple quality criteria on a generalist project.",
+      "Authored multimodal STEM prompts requiring visual interpretation and subject knowledge.",
+      "Prepared step-by-step reference solutions and expected answers based on visual evidence.",
     ],
-    tech: ["AI evaluation", "STEM problem writing"],
+  },
+  {
+    role: "AI Trainer",
+    company: "Handshake AI Fellowship · Remote",
+    duration: "October 2026",
+    points: [
+      "Developed STEM evaluation prompts, worked golden solutions and supporting references.",
+      "Evaluated generalist AI responses for prompt adherence and completeness.",
+    ],
+  },
+  {
+    role: "AI Image Evaluation",
+    company: "Ethara AI · Remote",
+    duration: "April – May 2026",
+    points: [
+      "Compared pairs of AI-generated images against shared prompts.",
+      "Applied consistent quality and prompt-adherence criteria to preference evaluations.",
+    ],
   },
 ];
 
 const certificates = [
-  { name: "AWS Academy", what: "Fundamentals of Machine Learning and Artificial Intelligence", date: "June 2026", href: "https://drive.google.com/file/d/1BIk7_Sc7RUaW5huU4AEgFMzN3jCe4OmH/view" },
-  { name: "Samsung Innovation Campus", what: "Artificial Intelligence", date: "December 2025", href: "https://drive.google.com/file/d/1ki-rynCThSec0uBKHNF42doLZuCazLy6/view" },
+  { name: "AWS Training & Certification", what: "Fundamentals of Machine Learning and Artificial Intelligence", date: "June 2026", href: "https://drive.google.com/file/d/1BIk7_Sc7RUaW5huU4AEgFMzN3jCe4OmH/view" },
+  { name: "Samsung Innovation Campus", what: "Artificial Intelligence", date: "October–December 2025", href: "https://drive.google.com/file/d/1ki-rynCThSec0uBKHNF42doLZuCazLy6/view" },
   { name: "NIELIT, Gorakhpur", what: "Industrial Training in Python Programming and Data Science", date: "June–July 2025", href: "https://drive.google.com/file/d/1kk1SUFNe4xAvoG1cc0OdTIEVkdTTp0H2/view" },
 ];
 
@@ -26,16 +42,15 @@ export function Experience() {
           <h2>Experience and training</h2>
         </div>
         <div className="two-col">
-          <div>
+          <div style={{ display: "grid", gap: "var(--space-xl)" }}>
             {experiences.map((exp) => (
-              <article key={exp.role}>
+              <article key={exp.company}>
                 <h3 className="block-title">{exp.role}</h3>
                 <p className="muted">{exp.company}</p>
                 <p className="when">{exp.duration}</p>
                 <ul className="points">
                   {exp.points.map((point) => <li key={point}>{point}</li>)}
                 </ul>
-                <p className="small muted" style={{ marginTop: "var(--space-md)" }}>{exp.tech.join(", ")}</p>
               </article>
             ))}
           </div>

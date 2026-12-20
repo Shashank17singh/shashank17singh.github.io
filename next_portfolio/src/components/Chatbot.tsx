@@ -5,10 +5,11 @@ import { Send, X } from "lucide-react";
 
 type Message = { role: "user" | "assistant"; content: string };
 
-const API_URL = "https://portfolio-chatbot-api-cztu.onrender.com/chat";
-const HEALTH_URL = "https://portfolio-chatbot-api-cztu.onrender.com/health";
+const API_BASE = (process.env.NEXT_PUBLIC_API_URL || "https://portfolio-chatbot-api-cztu.onrender.com").replace(/\/+$/, "");
+const API_URL = `${API_BASE}/chat`;
+const HEALTH_URL = `${API_BASE}/health`;
 const suggestions = [
-  "What projects has Shashank built?",
+  "What are Shashank’s featured projects?",
   "What are Shashank's skills?",
   "Is Shashank open to opportunities?",
 ];
@@ -49,7 +50,8 @@ export function Chatbot() {
       const response = await fetch(API_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: text, history: history.slice(-8) }),
+        body: JSON.stringify({ message: text, history: messages.slice(-6) }),
+        signal: AbortSignal.timeout(120_000),
       });
       if (!response.ok || !response.body)
         throw new Error("Chat service unavailable");
@@ -130,7 +132,7 @@ export function Chatbot() {
               {suggestions.map((question) => (
                 <button type="button" key={question} onClick={() => void send(question)}>
                   {question
-                    .replace("What projects has Shashank built?", "Projects?")
+                    .replace("What are Shashank’s featured projects?", "Projects?")
                     .replace("What are Shashank's skills?", "Skills?")
                     .replace("Is Shashank open to opportunities?", "Hiring?")}
                 </button>

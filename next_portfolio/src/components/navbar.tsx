@@ -24,14 +24,14 @@ function ThemeToggle() {
 }
 
 const navLinks = [
+  { label: "Projects", href: "#projects" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
 
-const EMAIL = "https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com";
+const EMAIL = "mailto:shashanksingh1709@gmail.com";
 const PHONE_TEL = "tel:+917905851722";
 
 export function Navbar() {
@@ -41,11 +41,11 @@ export function Navbar() {
     <header>
       <div className="notice">
         <div className="container">
-          <p>Open to software engineering and data science roles.</p>
+          <p>Open to 2027 graduate roles in software engineering, AI/ML and data.</p>
           <div style={{ display: "flex", gap: "var(--space-md)", alignItems: "center" }}>
             <a href={PHONE_TEL} aria-label="Call +91 79058 51722">+91 79058 51722</a>
             <span aria-hidden="true" style={{ color: "var(--color-rule)" }}>•</span>
-            <a href={EMAIL} target="_blank" rel="noopener noreferrer" aria-label="Send email to shashanksingh1709@gmail.com">Email me</a>
+            <a href={EMAIL} aria-label="Send email to shashanksingh1709@gmail.com">Email me</a>
           </div>
         </div>
       </div>
@@ -93,7 +93,7 @@ export function Navbar() {
               </li>
             ))}
             <li style={{ borderTop: "var(--rule-hair) solid var(--color-rule)", marginTop: "var(--space-2xs)", paddingTop: "var(--space-2xs)" }}>
-              <a href={EMAIL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} className="navlink">Email: shashanksingh1709@gmail.com</a>
+              <a href={EMAIL} onClick={() => setMenuOpen(false)} className="navlink">Email: shashanksingh1709@gmail.com</a>
             </li>
             <li>
               <a href={PHONE_TEL} onClick={() => setMenuOpen(false)} className="navlink">Phone: +91 79058 51722</a>

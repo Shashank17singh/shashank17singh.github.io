@@ -1,10 +1,10 @@
 const skills = [
-  { category: "Programming", items: ["Python", "TypeScript", "C++", "SQL"] },
-  { category: "Backend and databases", items: ["FastAPI", "Fastify", "PostgreSQL", "Redis", "REST APIs", "WebSockets"] },
-  { category: "Web development", items: ["React", "Next.js", "Monaco Editor", "Yjs", "Streamlit"] },
-  { category: "Machine learning and AI", items: ["XGBoost", "scikit-learn", "SHAP", "LangGraph", "Whisper", "Groq"] },
-  { category: "Development tools", items: ["Docker", "Git", "GitHub Actions", "pytest"] },
-  { category: "Systems and networking", items: ["C++17", "Multithreading", "libpcap", "TCP/UDP", "TLS/SNI"] },
+  { category: "Programming", items: ["Python", "SQL", "TypeScript", "C++"] },
+  { category: "Machine learning and AI", items: ["PyTorch", "scikit-learn", "XGBoost", "SHAP", "ONNX Runtime", "LangGraph", "LangChain"] },
+  { category: "Data and databases", items: ["PostgreSQL", "Supabase", "Redis", "Qdrant", "SQLite", "Pandas", "NumPy", "Matplotlib", "Excel"] },
+  { category: "Backend and APIs", items: ["FastAPI", "Flask", "Fastify", "REST APIs", "WebSockets", "Celery"] },
+  { category: "Web applications", items: ["React", "Next.js", "Streamlit", "Monaco Editor", "Yjs"] },
+  { category: "Cloud and development tools", items: ["Docker", "Git", "GitHub Actions", "AWS", "Vercel", "Render", "pytest"] },
 ];
 
 export function Skills() {

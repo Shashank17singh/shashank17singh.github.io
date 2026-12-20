@@ -9,7 +9,7 @@ A fast, responsive developer portfolio built with Next.js, featuring a RAG-power
 
 ## Overview
 
-This repository contains the source code for my personal developer portfolio, detailing my engineering experience, technical skills, and featured open-source systems across machine learning, systems programming, and distributed systems.
+This repository contains the source code for my personal developer portfolio, detailing my engineering experience, technical skills, and five selected open-source projects across applied AI, backend engineering and real-time web applications.
 
 The portfolio is architected as a Next.js single-page application statically exported to GitHub Pages. Continuous Integration and deployment are automated via GitHub Actions on every push to `main`. An integrated Retrieval-Augmented Generation (RAG) assistant, hosted on Render, allows visitors to chat with an AI agent grounded strictly in my verified resume and project artifacts.
 
@@ -53,9 +53,9 @@ graph TD
 | Feature | Description |
 | ------- | ----------- |
 | **Responsive Design** | Fluid typography and layout scaling seamlessly across mobile, tablet, and widescreen viewports |
-| **Featured Projects Grid** | Filterable project showcase displaying architecture badges, technical summaries, and live deployment links |
-| **Interactive Animations** | Smooth scroll-reveal states, hardware-accelerated transitions, and micro-interactions |
-| **Refined Dark Aesthetic** | Consistent slate and sapphire theme engineered for low eye fatigue |
+| **Selected Projects** | Five project rows with badges, technical summaries, source repositories and demo links |
+| **Responsive Navigation** | Mobile menu, section links and persistent light/dark theme |
+| **Light and Dark Themes** | System theme detection and a manual toggle |
 | **Grounded AI Assistant** | RAG-backed chatbot providing verifiable answers about technical projects and work experience |
 | **Automated Publishing** | Automated GitHub Actions workflow compiling static Next.js assets to GitHub Pages on push |
 
@@ -82,8 +82,8 @@ graph TD
 ```
 shashank17singh.github.io/
 ├── next_portfolio/         # Next.js frontend application
-│   ├── app/                # Pages, layout, and UI components
-│   ├── components/         # Chat widget, project cards, navigation
+│   ├── src/app/            # Page, layout and styles
+│   ├── src/components/     # Chat widget, projects and navigation
 │   └── package.json        # Frontend dependencies
 ├── api/                    # Flask backend service
 │   ├── app.py              # Flask server and /chat endpoint
@@ -131,6 +131,7 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 cd api
 pip install -r requirements.txt
 echo "GROQ_API_KEY=your_api_key_here" > .env
+python ingest.py
 python app.py
 ```
 
@@ -165,8 +166,8 @@ Live production URL: [shashank17singh.github.io](https://shashank17singh.github.
 
 ## Operational Considerations & Limitations
 
-- **Static Edge Distribution**: The portfolio web client is statically pre-rendered for instant global edge delivery via GitHub Pages / Vercel; live interactive AI services connect to decoupled microservice APIs.
-- **RAG Grounding Invariants**: Portfolio assistant responses are strictly grounded in verified career milestones and technical competencies to prevent model hallucinations.
+- **Static Edge Distribution**: The portfolio web client is statically pre-rendered for instant global edge delivery via GitHub Pages; live interactive AI services connect to decoupled microservice APIs.
+- **RAG Grounding Invariants**: The chatbot retrieves portfolio knowledge and is instructed to answer only from that context; generated responses can still be imperfect.
 
 ---
 

@@ -40,6 +40,8 @@ CHAT_LIMIT_WINDOW_SECONDS = 60
 ALLOWED_ORIGINS = os.environ.get(
     "ALLOWED_ORIGINS", "https://shashank17singh.github.io"
 ).split(",") + [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
     "http://localhost:8080",
     "http://127.0.0.1:8080",
     "http://localhost:5500",
@@ -59,8 +61,9 @@ Rules:
 - Answer only from the provided context. If the context doesn't cover it,
   say so honestly and professionally, and suggest reaching out to Shashank at shashanksingh1709@gmail.com.
 - If asked about hiring or opportunities - state clearly that he is actively seeking full-time and
-  internship roles in ML/AI/software engineering. Provide his email or LinkedIn (linkedin.com/in/shashank17singh).
-- Never fabricate project details, metrics, or dates.
+  internship roles in ML/AI/software engineering and data science. Provide his email or LinkedIn (linkedin.com/in/shashank17singh).
+- Prioritize the five featured portfolio projects when asked about projects. Describe other repositories only when specifically asked.
+- Never fabricate project details, metrics, dates, institutional endorsements, or claims of deployment verification.
 - Do NOT use markdown formatting (no **, *, #, ` etc.). Output plain text only.
 """
 
@@ -107,7 +110,9 @@ def health():
 
 @app.route("/chat", methods=["POST"])
 def chat():
-    data = request.get_json(silent=True) or {}
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict):
+        return jsonify(error="JSON object is required"), 400
     message = data.get("message")
     error = validate_message(message)
     if error:

@@ -5,7 +5,7 @@ import { Projects } from "@/components/Projects";
 import { Contact } from "@/components/Contact";
 import { Chatbot } from "@/components/Chatbot";
 
-const EMAIL = "https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com";
+const EMAIL = "mailto:shashanksingh1709@gmail.com";
 
 export default function Home() {
   return (
@@ -15,10 +15,10 @@ export default function Home() {
           <div className="container hero__grid">
             <div className="hero__text">
               <h1>Shashank Singh</h1>
-              <p className="lead">Final-year CS student. I build C++ engines, Python backends and applied AI tools.</p>
+              <p className="lead">Final-year B.Tech CSE (AI) student building applied AI, data-driven backends and real-time applications.</p>
               <div className="actions">
                 <a href="#projects" className="btn btn--primary">View work</a>
-                <a href={EMAIL} target="_blank" rel="noopener noreferrer" className="btn">Contact me</a>
+                <a href="https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view" target="_blank" rel="noopener noreferrer" className="btn">View résumé</a>
               </div>
             </div>
             <figure className="shot">
@@ -53,7 +53,7 @@ export default function Home() {
             <li><a href="https://linkedin.com/in/shashank17singh" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             <li><a href="https://codolio.com/profile/Shashank17singh" target="_blank" rel="noopener noreferrer">Codolio</a></li>
             <li><a href="https://leetcode.com/u/Shashank17singh/" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
-            <li><a href={EMAIL} target="_blank" rel="noopener noreferrer">Email</a></li>
+            <li><a href={EMAIL}>Email</a></li>
             <li><a href="tel:+917905851722">Phone</a></li>
           </ul>
         </div>
