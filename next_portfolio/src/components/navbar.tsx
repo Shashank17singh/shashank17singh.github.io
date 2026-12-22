@@ -41,7 +41,7 @@ export function Navbar() {
     <header>
       <div className="notice">
         <div className="container">
-          <p>Open to 2027 graduate roles in software engineering, AI/ML and data.</p>
+          <p>Open to 2027 graduate roles in backend engineering and applied AI.</p>
           <div style={{ display: "flex", gap: "var(--space-md)", alignItems: "center" }}>
             <a href={PHONE_TEL} aria-label="Call +91 79058 51722">+91 79058 51722</a>
             <span aria-hidden="true" style={{ color: "var(--color-rule)" }}>•</span>

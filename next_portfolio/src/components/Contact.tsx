@@ -36,7 +36,7 @@ export function Contact() {
         <div style={{ display: "grid", gap: "var(--space-md)", alignContent: "start" }}>
           <h2>Get in touch</h2>
           <p>
-            I am exploring graduate software engineering, AI/ML and data science roles, as well as opportunities to contribute to practical engineering projects.
+            I’m open to graduate roles and internships in backend engineering and applied AI.
           </p>
           <div style={{ display: "grid", gap: "var(--space-xs)" }}>
             <a className="close__mail" href={EMAIL}>shashanksingh1709@gmail.com</a>
