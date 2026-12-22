@@ -34,7 +34,7 @@ export function Contact() {
     <section id="contact" className="section close">
       <div className="container close__grid">
         <div style={{ display: "grid", gap: "var(--space-md)", alignContent: "start" }}>
-          <h2>Get in touch</h2>
+          <h2>Get in Touch</h2>
           <p>
             I’m open to graduate roles and internships in backend engineering and applied AI.
           </p>
@@ -45,7 +45,7 @@ export function Contact() {
         </div>
         <div className="profiles">
           <LinkGroup title="Elsewhere" links={socialLinks} />
-          <LinkGroup title="Coding profiles" links={codingLinks} />
+          <LinkGroup title="Coding Profiles" links={codingLinks} />
         </div>
       </div>
     </section>

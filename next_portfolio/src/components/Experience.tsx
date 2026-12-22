@@ -41,7 +41,7 @@ export function Experience() {
     <section id="experience" className="section">
       <div className="container">
         <div className="head">
-          <h2>Experience and training</h2>
+          <h2>Experience and Training</h2>
         </div>
         <div className="two-col">
           <div style={{ display: "grid", gap: "var(--space-xl)" }}>

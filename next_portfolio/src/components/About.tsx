@@ -3,7 +3,7 @@ export function About() {
     <section id="about" className="section section--tight">
       <div className="container statement-row">
         <div>
-          <h2>About me</h2>
+          <h2>About Me</h2>
         </div>
         <div style={{ display: "grid", gap: "var(--space-md)" }}>
           <p>I’m a final-year B.Tech student in Computer Science and Engineering (AI) at the University of Lucknow. I build backend APIs, real-time web apps, and applied AI tools. I work with Python, TypeScript, and C++.</p>

@@ -1,7 +1,7 @@
 import { About } from "@/components/About";
-import { Skills } from "@/components/Skills";
-import { Experience } from "@/components/Experience";
 import { Projects } from "@/components/Projects";
+import { Experience } from "@/components/Experience";
+import { Skills } from "@/components/Skills";
 import { Contact } from "@/components/Contact";
 import { Chatbot } from "@/components/Chatbot";
 
@@ -37,9 +37,9 @@ export default function Home() {
         </section>
 
         <Projects />
+        <Experience />
         <About />
         <Skills />
-        <Experience />
         <Contact />
       </main>
 

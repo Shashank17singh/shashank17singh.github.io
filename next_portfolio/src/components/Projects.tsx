@@ -10,6 +10,15 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "CodeSync",
+    description: "A browser-based collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection, version history, AI review, sandboxed code execution and an online judge.",
+    tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
+    github: "https://github.com/Shashank17singh/CodeSync",
+    demo: "https://codesync-team.vercel.app/guest",
+    demoLabel: "Guest Demo",
+    live: true,
+  },
+  {
     title: "Agentic Fraud Sentinel",
     description: "Card fraud detection trained on 590,540 IEEE-CIS transactions. Achieved 0.8875 ROC-AUC on a chronological holdout, with SHAP explanations, LangGraph analyst review and live monitoring. Includes news screening.",
     tech: ["Python", "XGBoost", "LangGraph", "SHAP", "FastAPI", "Docker"],
@@ -26,30 +35,21 @@ const projects: Project[] = [
     live: true,
   },
   {
-    title: "CodeSync",
-    description: "A browser-based collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection, version history, AI review, sandboxed code execution and an online judge.",
-    tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
-    github: "https://github.com/Shashank17singh/CodeSync",
-    demo: "https://codesync-team.vercel.app/guest",
-    demoLabel: "Guest demo",
-    live: true,
-  },
-  {
     title: "CampusMind",
     description: "A multi-agent academic assistant for university documents with cited RAG answers, hybrid search, study planning, reminders and document summarization. Explore the sample course in guest mode.",
     tech: ["Python", "FastAPI", "LangGraph", "React", "Supabase", "Qdrant"],
     github: "https://github.com/Shashank17singh/CampusMind",
     demo: "https://campusmind-uol.vercel.app/demo",
-    demoLabel: "Guest demo",
+    demoLabel: "Guest Demo",
     live: true,
   },
   {
     title: "Learning Analytics Engine",
-    description: "AI-assisted assessments, company-specific placement practice and cohort analytics. Stores quiz telemetry in Supabase PostgreSQL and analyzes scores, timing and mastery with Pandas and scikit-learn.",
+    description: "AI-assisted assessments, company-specific placement practice and cohort analytics. Stores quiz telemetry in Supabase PostgreSQL and analyzes scores, timing and mastery with pandas and scikit-learn.",
     tech: ["Python", "Streamlit", "Supabase", "PostgreSQL", "Pandas", "scikit-learn"],
     github: "https://github.com/Shashank17singh/Learning-Analytics-Engine",
     demo: "https://learning-analytics-engine.streamlit.app/?demo=1",
-    demoLabel: "Guest demo",
+    demoLabel: "Guest Demo",
     live: true,
   },
 ];
@@ -104,7 +104,7 @@ export function Projects() {
     <section id="projects" className="section">
       <div className="container">
         <div className="head">
-          <h2>Selected projects</h2>
+          <h2>Selected Projects</h2>
         </div>
 
         <ul className="ruled">
@@ -128,9 +128,9 @@ export function Projects() {
                       href={project.demo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`${project.demoLabel ?? "Live demo"} for ${project.title}`}
+                      aria-label={`${project.demoLabel ?? "Live Demo"} for ${project.title}`}
                     >
-                      {project.demoLabel ?? "Live demo"}
+                      {project.demoLabel ?? "Live Demo"}
                     </a>
                   )}
                 </div>
