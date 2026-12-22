@@ -22,10 +22,10 @@ const experiences = [
     company: "Ethara AI · Remote",
     duration: "April – May 2026",
     points: [
-      "Evaluated and annotated data for LLM post-training, including generalist and evaluation tasks.",
-      "Assisted with Python-based evaluation and data-processing workflows for model response assessment.",
-      "Compared model outputs before and after changes for accuracy, consistency, formatting and instruction adherence.",
-      "Validated JSON and CSV datasets and documented recurring model-response errors to support quality improvement.",
+      "Prepared and annotated data for LLM post-training workflows across generalist and evaluation projects.",
+      "Evaluated model responses for correctness, relevance, completeness, clarity, safety and instruction adherence.",
+      "Compared responses to shared prompts and provided reasoned preference judgments using established rubrics.",
+      "Performed quality assurance and self-review checks to maintain consistency and identify response errors.",
     ],
   },
 ];
