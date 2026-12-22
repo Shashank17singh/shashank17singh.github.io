@@ -22,16 +22,16 @@ export default function Home() {
               </div>
             </div>
             <figure className="shot">
-              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="TruthLens forensic platform with multi-modal inspection and explainability evidence">
+              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="CodeSync dashboard with controls to create or join a coding room">
                 <img
-                  src="/work/truthlens.png"
-                  width={2880}
-                  height={1800}
-                  alt="TruthLens forensic platform showing deepfake detection results and explainability evidence"
+                  src="/work/codesync.png"
+                  width={1024}
+                  height={485}
+                  alt="CodeSync room dashboard showing controls to create or join a coding room"
                   fetchPriority="high"
                 />
               </div>
-              <figcaption className="caption">TruthLens, live on Vercel: multi-modal deepfake detection with explainability and signed audit reports.</figcaption>
+              <figcaption className="caption">CodeSync is a collaborative code editor with live cursors, version history, and shared coding rooms.</figcaption>
             </figure>
           </div>
         </section>
