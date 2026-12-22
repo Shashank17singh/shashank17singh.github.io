@@ -21,6 +21,7 @@ Programming: Python, SQL, TypeScript, C++. Machine learning and AI: PyTorch, sci
 His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens, CodeSync, CampusMind, and Learning Analytics Engine. CodeSync, CampusMind and Learning Analytics Engine have guest demos that visitors can use without signing in. Other projects listed below are additional GitHub repositories, not featured projects on the portfolio.
 - Hotseat (Voice-based mock interviews)
 - Code Sentinel (Evidence-based integrity triage system for coding assessments)
+- PatchPilot (AI-assisted C and C++ bug fixing with diff approval and build and test verification)
 - Customer Churn Prediction (Interactive telecom churn predictor with an ANN classifier)
 - DPI Engine (Deep packet inspection in C++)
 - Your Own AI Vector Database (Local RAG pipeline & HNSW/KD-Tree)
@@ -120,6 +121,10 @@ House Price Predictor is a NIELIT capstone that predicts Mumbai property prices 
 ## Code Sentinel
 
 Code Sentinel is an evidence-based integrity triage system for coding assessments, powered by MOSS-style fingerprinting, a Groq LLM investigator, and Streamlit. It gathers independent pieces of evidence for every submission. GitHub: https://github.com/Shashank17singh/Code-Sentinel. Live demo: https://code-sentinel.streamlit.app/.
+
+## PatchPilot
+
+PatchPilot is a Python command-line tool for fixing small bugs in C and C++ projects. The user describes a bug in plain English and reviews each proposed edit as a diff before approving it. PatchPilot builds with g++, Make, or CMake and runs the project's tests. If no attempt succeeds, it restores the original files. It supports Groq, Gemini, OpenRouter, and local models through Ollama. GitHub: https://github.com/Shashank17singh/PatchPilot. Streamlit demo: https://patchpilots.streamlit.app/.
 
 ## Customer Churn Prediction
 
