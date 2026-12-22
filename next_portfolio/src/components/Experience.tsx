@@ -1,11 +1,11 @@
 const experiences = [
   {
-    role: "AI Trainer · STEM",
+    role: "AI Trainer – STEM",
     company: "AfterQuery · Remote",
     duration: "November 2026",
     points: [
       "Authored multimodal STEM prompts requiring visual interpretation and subject knowledge.",
-      "Prepared step-by-step reference solutions and expected answers based on visual evidence.",
+      "Wrote step-by-step golden solutions showing how to approach each problem, and provided reference answers.",
     ],
   },
   {
@@ -13,8 +13,8 @@ const experiences = [
     company: "Handshake AI Fellowship · Remote",
     duration: "October 2026",
     points: [
-      "Developed STEM evaluation prompts, worked golden solutions and supporting references.",
-      "Evaluated generalist AI responses for prompt adherence and completeness.",
+      "Created STEM prompts and reference answers, and wrote step-by-step golden solutions with supporting references.",
+      "Evaluated AI-generated responses on generalist projects against the requirements of their prompts.",
     ],
   },
   {
@@ -23,9 +23,9 @@ const experiences = [
     duration: "April – May 2026",
     points: [
       "Prepared and annotated data for LLM post-training workflows across generalist and evaluation projects.",
-      "Evaluated model responses for correctness, relevance, completeness, clarity, safety and instruction adherence.",
-      "Compared responses to shared prompts and provided reasoned preference judgments using established rubrics.",
-      "Performed quality assurance and self-review checks to maintain consistency and identify response errors.",
+      "Evaluated model responses for accuracy, relevance, completeness, safety and instruction adherence.",
+      "Compared model responses using established evaluation rubrics and provided reasoned preference judgments.",
+      "Performed quality assurance checks to maintain annotation consistency.",
     ],
   },
 ];
