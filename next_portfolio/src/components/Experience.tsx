@@ -18,7 +18,7 @@ const experiences = [
     ],
   },
   {
-    role: "AI Evaluator · Generalist",
+    role: "LLM Post-Training Intern",
     company: "Ethara AI · Remote",
     duration: "April – May 2026",
     points: [
