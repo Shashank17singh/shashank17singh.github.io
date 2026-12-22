@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     siteName: "Shashank Singh Portfolio",
     images: [
       {
-        url: "/work/codesync.png",
-        width: 1024,
-        height: 485,
-        alt: "CodeSync dashboard with controls to create or join a coding room",
+        url: "/work/codesync-live-cursors.png",
+        width: 2160,
+        height: 1350,
+        alt: "CodeSync collaborators editing a shared Python file with live cursors",
       },
     ],
     locale: "en_IN",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shashank Singh | Backend Development & Applied AI | System Design",
     description: "Backend APIs, real-time web apps, and applied AI tools by Shashank Singh.",
-    images: ["/work/codesync.png"],
+    images: ["/work/codesync-live-cursors.png"],
   },
 };
 

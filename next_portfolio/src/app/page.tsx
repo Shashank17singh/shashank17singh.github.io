@@ -22,16 +22,16 @@ export default function Home() {
               </div>
             </div>
             <figure className="shot">
-              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="CodeSync dashboard with controls to create or join a coding room">
+              <div className="shot__frame" data-slot="hero" data-kind="product" data-alt="Two CodeSync collaborators editing the same Python file with live cursors">
                 <img
-                  src="/work/codesync.png"
-                  width={1024}
-                  height={485}
-                  alt="CodeSync room dashboard showing controls to create or join a coding room"
+                  src="/work/codesync-live-cursors.png"
+                  width={2160}
+                  height={1350}
+                  alt="CodeSync showing two collaborators in main.py with a named live cursor"
                   fetchPriority="high"
                 />
               </div>
-              <figcaption className="caption">CodeSync is a collaborative code editor with live cursors, version history, and shared coding rooms.</figcaption>
+              <figcaption className="caption">Two collaborators edit the same Python file in CodeSync, with live cursors and synchronized changes.</figcaption>
             </figure>
           </div>
         </section>
