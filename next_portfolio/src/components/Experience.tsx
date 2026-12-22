@@ -1,6 +1,6 @@
 const experiences = [
   {
-    role: "AI Trainer – STEM",
+    role: "AI Trainer",
     company: "AfterQuery · Remote",
     duration: "November 2026",
     points: [
