@@ -22,8 +22,10 @@ const experiences = [
     company: "Ethara AI · Remote",
     duration: "April – May 2026",
     points: [
-      "Compared pairs of AI-generated images against shared prompts.",
-      "Applied consistent quality and prompt-adherence criteria to preference evaluations.",
+      "Evaluated and annotated data for LLM post-training, including generalist and evaluation tasks.",
+      "Assisted with Python-based evaluation and data-processing workflows for model response assessment.",
+      "Compared model outputs before and after changes for accuracy, consistency, formatting and instruction adherence.",
+      "Validated JSON and CSV datasets and documented recurring model-response errors to support quality improvement.",
     ],
   },
 ];
