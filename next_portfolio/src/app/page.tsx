@@ -15,7 +15,7 @@ export default function Home() {
           <div className="container hero__grid">
             <div className="hero__text">
               <h1>Shashank Singh</h1>
-              <p className="lead">Final-year B.Tech CSE (AI) student building applied AI, data-driven backends and real-time applications.</p>
+              <p className="lead">Backend Development &amp; Applied AI | System Design</p>
               <div className="actions">
                 <a href="#projects" className="btn btn--primary">View work</a>
                 <a href="https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view" target="_blank" rel="noopener noreferrer" className="btn">Resume</a>

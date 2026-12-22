@@ -4,8 +4,8 @@ import { Navbar } from "@/components/navbar";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shashank17singh.github.io"),
-  title: "Shashank Singh | Applied AI & Software Engineering",
-  description: "Final-year B.Tech CSE (AI) student at the University of Lucknow. Explore applied AI, backend and real-time software projects.",
+  title: "Shashank Singh | Backend Development & Applied AI | System Design",
+  description: "Final-year B.Tech CSE (AI) student at the University of Lucknow building backend APIs, real-time web apps, and applied AI tools.",
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Shashank Singh | Applied AI & Software Engineering",
-    description: "Applied AI, backend engineering and real-time software projects. Explore demos and source code.",
+    title: "Shashank Singh | Backend Development & Applied AI | System Design",
+    description: "Backend APIs, real-time web apps, and applied AI tools by Shashank Singh.",
     url: "https://shashank17singh.github.io",
     siteName: "Shashank Singh Portfolio",
     images: [
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shashank Singh | Applied AI & Software Engineering",
-    description: "Applied AI, backend engineering and real-time software projects. Explore demos and source code.",
+    title: "Shashank Singh | Backend Development & Applied AI | System Design",
+    description: "Backend APIs, real-time web apps, and applied AI tools by Shashank Singh.",
     images: ["/work/truthlens.png"],
   },
 };

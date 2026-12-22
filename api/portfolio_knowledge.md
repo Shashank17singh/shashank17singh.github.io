@@ -2,7 +2,7 @@
 
 ## Profile
 
-Shashank Singh is a final-year B.Tech Computer Science and Engineering (AI) student at the University of Lucknow, graduating in May 2027. His focus is applied machine learning, AI agents, backend development, real-time web applications and data analytics. He is exploring graduate opportunities in software engineering, AI/ML and data science.
+Shashank Singh’s headline is “Backend Development & Applied AI | System Design.” He is a final-year B.Tech student in Computer Science and Engineering (AI) at the University of Lucknow, with expected graduation in May 2027. He builds backend APIs, real-time web apps, and applied AI tools using Python, TypeScript, and C++. His projects include CodeSync, a real-time collaborative code editor, Hotseat, a voice-based mock interview app, and Agentic Fraud Sentinel, which explains fraud predictions and routes flagged transactions for analyst review. He is open to graduate roles and internships in backend engineering, full-stack development, and applied AI.
 
 ## Education and Training
 
