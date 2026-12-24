@@ -11,7 +11,7 @@ export function About() {
           <p>I’m open to graduate roles and internships in backend engineering, full-stack development, and applied AI.</p>
           <div>
             <h3>Education</h3>
-            <p>University of Lucknow · B.Tech CSE (AI)<br />October 2023 – May 2027 (expected)</p>
+            <p>University of Lucknow · B.Tech CSE (AI)<br />October 2023 – June 2027 (expected)</p>
             <p>Einstein Public School, Pratapgarh, Uttar Pradesh<br />Class XII (2022) · Class X (2020)</p>
           </div>
         </div>
