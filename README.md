@@ -7,6 +7,12 @@ A fast, responsive developer portfolio built with Next.js, featuring a RAG-power
 
 ---
 
+## Verified scope and validation
+
+- **Functional / data scope:** The [selected-project component](next_portfolio/src/components/Projects.tsx) presents 6 projects; [chatbot knowledge](api/portfolio_knowledge.md) distinguishes selected projects from other repositories.
+- **Automated validation:** 23 pytest tests passed for chatbot logic ([GitHub Actions run, 2026-12-24](https://github.com/Shashank17singh/shashank17singh.github.io/actions/runs/51624897042), commit `9ac9308`). No measured statement or branch coverage percentage was verified.
+- **Measurement limits:** Project-specific figures refer to each linked repository's evaluation or CI evidence. The portfolio itself has no verified end-to-end traffic, latency or availability benchmark.
+
 ## Overview
 
 This repository contains the source code for my personal developer portfolio, detailing my engineering experience, technical skills, and six selected open-source projects across applied AI, backend engineering and real-time web applications.
