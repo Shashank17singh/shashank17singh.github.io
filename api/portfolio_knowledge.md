@@ -18,8 +18,7 @@ Programming: Python, SQL, TypeScript, C++. Machine learning and AI: PyTorch, sci
 
 ## Projects Summary
 
-His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens, CodeSync, CampusMind, and Learning Analytics Engine. CodeSync, CampusMind and Learning Analytics Engine have guest demos that visitors can use without signing in. Other projects listed below are additional GitHub repositories, not featured projects on the portfolio.
-- Hotseat (Voice-based mock interviews)
+His portfolio features six selected projects: CodeSync, Agentic Fraud Sentinel, Hotseat, TruthLens, CampusMind, and Learning Analytics Engine. CodeSync, CampusMind and Learning Analytics Engine have guest demos that visitors can use without signing in. Other projects listed below are additional GitHub repositories, not featured projects on the portfolio.
 - Code Sentinel (Evidence-based integrity triage system for coding assessments)
 - PatchPilot (AI-assisted C and C++ bug fixing with diff approval and build and test verification)
 - Customer Churn Prediction (Interactive telecom churn predictor with an ANN classifier)
@@ -31,7 +30,7 @@ His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens
 - Agentic JobHunt (Automated job discovery)
 - Hire Me AI (Resume parsing and recruiter chatbot)
 - Conversational RAG Chatbot (Multi-turn PDF chat)
-- AI Resume Screener (Automated resume scoring)
+- AI Resume Screener (Automated Resume scoring)
 - Home Price Suite (End-to-end ML REST API)
 - SolarWind Forecaster (Geomagnetic storm forecasting from NASA and NOAA data)
 - Sports Person Classifier (Computer vision classification)
@@ -40,11 +39,11 @@ His portfolio features five selected projects: Agentic Fraud Sentinel, TruthLens
 
 ## Hotseat
 
-Hotseat is a spoken mock interview built with Next.js and TypeScript. It reads your resume, asks questions built from it, follows up on your answers, and scores each one. Speech is transcribed with Whisper and the questions run on Groq. GitHub: https://github.com/Shashank17singh/Hotseat. Live demo: https://hotseat-black-chi.vercel.app/.
+Hotseat is a spoken mock interview built with Next.js and TypeScript. It reads your Resume, asks questions built from it, follows up on your answers, and generates scored reports with delivery metrics. Speech is transcribed with Whisper and the questions run on Groq. It includes 7 company practice tracks with 12 original scenarios each (84 total) and 15-question practice rounds. GitHub: https://github.com/Shashank17singh/Hotseat. Live demo: https://hotseat-black-chi.vercel.app/.
 
 ## CodeSync
 
-CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. GitHub: https://github.com/Shashank17singh/CodeSync. Visitors can [create or join a guest room](https://codesync-team.vercel.app/guest) without signing in.
+CodeSync is a browser code editor where a whole room types in one file at once, with live cursors, chat, history, sandboxed code runs, and an online judge. It is built with React, TypeScript, Yjs, Fastify, PostgreSQL, Redis, and gVisor for the sandbox. A single local in-memory load-test run with 500 simulated users at 1 edit/s each recorded 39 ms p95 collaboration latency and 100% delivery. Redis and PostgreSQL were represented by in-memory stand-ins; this is not a production benchmark. GitHub: https://github.com/Shashank17singh/CodeSync. Visitors can [create or join a guest room](https://codesync-team.vercel.app/guest) without signing in.
 
 ## CampusMind
 
@@ -80,15 +79,15 @@ YouTube Scrapper is a multi-playlist RAG system that returns grounded answers wi
 
 ## Agentic JobHunt
 
-Agentic JobHunt automates job discovery through public ATS APIs, deterministic filtering, and two-stage LLM resume matching that prepares tailored application kits. GitHub: https://github.com/Shashank17singh/JobHunt.
+Agentic JobHunt automates job discovery through public ATS APIs, deterministic filtering, and two-stage LLM Resume matching that prepares tailored application kits. GitHub: https://github.com/Shashank17singh/JobHunt.
 
 ## Hire Me AI
 
-Hire Me AI is a FastAPI application that parses PDF resumes into Pydantic schemas and provides a Gemini-powered, fact-grounded recruiter chatbot. GitHub: https://github.com/Shashank17singh/Hire-Me-AI. Live demo: https://hiremeai-dn64.onrender.com/.
+Hire Me AI is a FastAPI application that parses PDF Resume files into Pydantic schemas and provides a Gemini-powered, fact-grounded recruiter chatbot. GitHub: https://github.com/Shashank17singh/Hire-Me-AI. Live demo: https://hiremeai-dn64.onrender.com/.
 
 ## Agentic Fraud Sentinel
 
-Agentic Fraud Sentinel is a card fraud-detection system trained on the IEEE-CIS dataset (590K real transactions). An Optuna-tuned XGBoost model with a chronological split and SMOTE on training rows scores 0.8875 ROC-AUC and 0.5110 PR-AUC on later, unseen transactions, catching 47% of fraud at 55% precision. A LangGraph workflow explains each score with SHAP, applies policy rules and pauses risky cases for an analyst to approve or deny. The FastAPI service tracks drift, latency and live precision and recall from outcome feedback; replaying 1,000 real labelled transactions gave 50% precision and 40% recall. The dashboard also includes a TF-IDF/logistic-regression news screener that evaluates writing style, not factual truth. GitHub: https://github.com/Shashank17singh/Agentic-Fraud-Sentinel. Live demo: https://agentic-fraud-sentinel.streamlit.app/.
+Agentic Fraud Sentinel is a card fraud-detection system developed using the IEEE-CIS dataset of 590,540 transactions. An Optuna-tuned XGBoost model with a chronological split and SMOTE on training rows scores 0.8875 ROC-AUC and 0.5110 PR-AUC on 118,108 chronologically held-out test transactions, catching 47% of fraud at 55% precision. A LangGraph workflow explains each score with SHAP, applies policy rules and pauses risky cases for an analyst to approve or deny. The FastAPI service tracks drift, latency and live precision and recall from outcome feedback; replaying 1,000 real labelled transactions gave 50% precision and 40% recall. The dashboard also includes a TF-IDF/logistic-regression news screener that evaluates writing style, not factual truth. GitHub: https://github.com/Shashank17singh/Agentic-Fraud-Sentinel. Live demo: https://agentic-fraud-sentinel.streamlit.app/.
 
 ## Conversational RAG Chatbot
 
@@ -96,7 +95,7 @@ Conversational RAG Chatbot is a multi-turn PDF chat application using Streamlit,
 
 ## AI Resume Screener
 
-AI Resume Screener is a Streamlit application for automated resume scoring and skill-gap analysis with Pydantic schemas, caching, retry handling, and Gemini. GitHub: https://github.com/Shashank17singh/AI-Resume-Screener. Live demo: https://screen-resumes-ai.streamlit.app/.
+AI Resume Screener is a Streamlit application for automated Resume scoring and skill-gap analysis with Pydantic schemas, caching, retry handling, and Gemini. GitHub: https://github.com/Shashank17singh/AI-Resume-Screener. Live demo: https://screen-Resume files-ai.streamlit.app/.
 
 ## Home Price Suite
 

@@ -9,9 +9,9 @@ A fast, responsive developer portfolio built with Next.js, featuring a RAG-power
 
 ## Overview
 
-This repository contains the source code for my personal developer portfolio, detailing my engineering experience, technical skills, and five selected open-source projects across applied AI, backend engineering and real-time web applications.
+This repository contains the source code for my personal developer portfolio, detailing my engineering experience, technical skills, and six selected open-source projects across applied AI, backend engineering and real-time web applications.
 
-The portfolio is architected as a Next.js single-page application statically exported to GitHub Pages. Continuous Integration and deployment are automated via GitHub Actions on every push to `main`. An integrated Retrieval-Augmented Generation (RAG) assistant, hosted on Render, allows visitors to chat with an AI agent grounded strictly in my verified resume and project artifacts.
+The portfolio is architected as a Next.js single-page application statically exported to GitHub Pages. Continuous Integration and deployment are automated via GitHub Actions on every push to `main`. An integrated Retrieval-Augmented Generation (RAG) assistant, hosted on Render, allows visitors to chat with an AI agent grounded strictly in my verified Resume and project artifacts.
 
 ---
 
@@ -53,7 +53,7 @@ graph TD
 | Feature | Description |
 | ------- | ----------- |
 | **Responsive Design** | Fluid typography and layout scaling seamlessly across mobile, tablet, and widescreen viewports |
-| **Selected Projects** | Five project rows with badges, technical summaries, source repositories and demo links |
+| **Selected Projects** | Six project rows with badges, technical summaries, source repositories and demo links |
 | **Responsive Navigation** | Mobile menu, section links and persistent light/dark theme |
 | **Light and Dark Themes** | System theme detection and a manual toggle |
 | **Grounded AI Assistant** | RAG-backed chatbot providing verifiable answers about technical projects and work experience |

@@ -11,7 +11,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "CodeSync",
-    description: "A browser-based collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection, version history, AI review, sandboxed code execution and an online judge.",
+    description: "A collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection and sandboxed code execution. A local in-memory load test with 500 simulated users at 1 edit/s each measured 39 ms p95 latency.",
     tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
     github: "https://github.com/Shashank17singh/CodeSync",
     demo: "https://codesync-team.vercel.app/guest",
@@ -20,10 +20,18 @@ const projects: Project[] = [
   },
   {
     title: "Agentic Fraud Sentinel",
-    description: "Card fraud detection trained on 590,540 IEEE-CIS transactions. Achieved 0.8875 ROC-AUC on a chronological holdout, with SHAP explanations, LangGraph analyst review and live monitoring. Includes news screening.",
+    description: "Explainable XGBoost fraud detection using 590,540 IEEE-CIS transactions, with 0.8875 ROC-AUC on 118,108 chronologically held-out test transactions. SHAP explanations, LangGraph analyst review and live monitoring.",
     tech: ["Python", "XGBoost", "LangGraph", "SHAP", "FastAPI", "Docker"],
     github: "https://github.com/Shashank17singh/Agentic-Fraud-Sentinel",
     demo: "https://agentic-fraud-sentinel.streamlit.app/",
+    live: true,
+  },
+  {
+    title: "Hotseat",
+    description: "Voice-based mock interviews with Resume-based questions, Whisper transcription, adaptive Groq follow-ups, scored feedback and delivery metrics. Includes 7 company practice tracks, 84 original scenarios and 15-question practice rounds.",
+    tech: ["Next.js", "TypeScript", "Groq", "Whisper"],
+    github: "https://github.com/Shashank17singh/Hotseat",
+    demo: "https://hotseat-black-chi.vercel.app/",
     live: true,
   },
   {
@@ -62,6 +70,14 @@ const PROJECT_ICONS: Record<string, React.ReactNode> = {
       <rect x="6.5" y="10" width="19" height="12.5" rx="2" stroke="#ef4444" strokeWidth="2" />
       <path d="M6.5 14H25.5" stroke="#ef4444" strokeWidth="2" />
       <path d="M10 19H14" stroke="rgba(255,255,255,0.5)" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  ),
+  Hotseat: (
+    <svg width="22" height="22" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="32" height="32" rx="7" fill="#24130f" />
+      <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.25" stroke="rgba(251,146,60,0.25)" strokeWidth="1.5" />
+      <rect x="13" y="6" width="6" height="14" rx="3" stroke="#fb923c" strokeWidth="2" />
+      <path d="M10 13V17A6 6 0 0 0 22 17V13M16 23V26M12 26H20" stroke="#fb923c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   ),
   TruthLens: (
