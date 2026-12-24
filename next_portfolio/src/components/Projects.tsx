@@ -11,7 +11,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "CodeSync",
-    description: "A collaborative IDE with conflict-free Yjs editing, live cursors, offline reconnection and sandboxed code execution. A local in-memory load test with 500 simulated users at 1 edit/s each measured 39 ms p95 latency.",
+    description: "Collaborative IDE with Yjs editing, live cursors and sandboxed code execution. One 20-second local in-memory test with 500 simulated users at 1 edit/s each recorded 39 ms p95 latency and all expected updates delivered.",
     tech: ["React", "TypeScript", "Yjs", "Fastify", "Neon Postgres", "Redis", "gVisor"],
     github: "https://github.com/Shashank17singh/CodeSync",
     demo: "https://codesync-team.vercel.app/guest",
@@ -20,7 +20,7 @@ const projects: Project[] = [
   },
   {
     title: "Agentic Fraud Sentinel",
-    description: "Explainable XGBoost fraud detection using 590,540 IEEE-CIS transactions, with 0.8875 ROC-AUC on 118,108 chronologically held-out test transactions. SHAP explanations, LangGraph analyst review and live monitoring.",
+    description: "Explainable XGBoost fraud detection on 590,540 IEEE-CIS transactions: 0.8875 ROC-AUC on 118,108 chronologically held-out transactions, with 54.8% precision and 47.2% recall at the validation-selected threshold. SHAP and LangGraph support analyst review.",
     tech: ["Python", "XGBoost", "LangGraph", "SHAP", "FastAPI", "Docker"],
     github: "https://github.com/Shashank17singh/Agentic-Fraud-Sentinel",
     demo: "https://agentic-fraud-sentinel.streamlit.app/",
@@ -28,7 +28,7 @@ const projects: Project[] = [
   },
   {
     title: "Hotseat",
-    description: "Voice-based mock interviews with Resume-based questions, Whisper transcription, adaptive Groq follow-ups, scored feedback and delivery metrics. Includes 7 company practice tracks, 84 original scenarios and 15-question practice rounds.",
+    description: "Voice-based mock interviews with Resume-based questions, adaptive follow-ups and scored feedback. Includes 7 company practice tracks and 84 original scenarios; 348 unit and 122 browser tests passed in CI.",
     tech: ["Next.js", "TypeScript", "Groq", "Whisper"],
     github: "https://github.com/Shashank17singh/Hotseat",
     demo: "https://hotseat-black-chi.vercel.app/",
@@ -36,7 +36,7 @@ const projects: Project[] = [
   },
   {
     title: "TruthLens",
-    description: "Multimodal AI-content detection for images, audio and text, with Grad-CAM and frequency analysis, ONNX inference and tamper-evident PDF reports. Use Instant Demo to explore without signing up.",
+    description: "AI-content detection across images, audio and text. The configured image model recorded 0.981 ROC-AUC on 9,910 GenImage test images, dropping to 0.906 on a set including unseen BigGAN. Scores are signals, not proof. Try Instant Demo.",
     tech: ["PyTorch", "ONNX Runtime", "FastAPI", "React", "TypeScript", "Celery"],
     github: "https://github.com/Shashank17singh/TruthLens",
     demo: "https://truthlens-forensic.vercel.app/",
@@ -44,7 +44,7 @@ const projects: Project[] = [
   },
   {
     title: "CampusMind",
-    description: "A multi-agent academic assistant for university documents with cited RAG answers, hybrid search, study planning, reminders and document summarization. Explore the sample course in guest mode.",
+    description: "Multi-agent academic assistant with cited RAG answers, hybrid search, study planning and summarization. The evaluation corpus catalogue lists 34 public university document sources; 1,234 backend and 34 frontend tests passed in CI. Retrieval quality is not yet independently validated.",
     tech: ["Python", "FastAPI", "LangGraph", "React", "Supabase", "Qdrant"],
     github: "https://github.com/Shashank17singh/CampusMind",
     demo: "https://campusmind-uol.vercel.app/demo",
@@ -53,7 +53,7 @@ const projects: Project[] = [
   },
   {
     title: "Learning Analytics Engine",
-    description: "AI-assisted assessments, company-specific placement practice and cohort analytics. Stores quiz telemetry in Supabase PostgreSQL and analyzes scores, timing and mastery with pandas and scikit-learn.",
+    description: "AI-assisted assessments and cohort analytics with Supabase PostgreSQL. Includes 13 company practice profiles and no-AI daily aptitude drills across 4 skills; 154 automated tests passed in CI.",
     tech: ["Python", "Streamlit", "Supabase", "PostgreSQL", "Pandas", "scikit-learn"],
     github: "https://github.com/Shashank17singh/Learning-Analytics-Engine",
     demo: "https://learning-analytics-engine.streamlit.app/?demo=1",
