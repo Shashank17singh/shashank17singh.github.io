@@ -11,10 +11,10 @@ const experiences = [
   {
     role: "AI Trainer",
     company: "Handshake AI Fellowship · Remote",
-    duration: "October 2026",
+    duration: "July – October 2026",
     points: [
-      "Created STEM prompts and reference answers, and wrote step-by-step golden solutions with supporting references.",
-      "Evaluated AI-generated responses on generalist projects against the requirements of their prompts.",
+      "Authored RLHF STEM prompts and reference answers, and wrote step-by-step golden solutions with supporting references.",
+      "Evaluated AI-generated responses on generalist and STEM projects against prompt constraints and evaluation rubrics.",
     ],
   },
   {
@@ -24,7 +24,7 @@ const experiences = [
     points: [
       "Prepared and annotated data for LLM post-training workflows across generalist and evaluation projects.",
       "Evaluated model responses for accuracy, relevance, completeness, safety and instruction adherence.",
-      "Compared model responses using established evaluation rubrics and provided reasoned preference judgments.",
+      "Compared text and paired AI-generated image outputs using established evaluation rubrics and provided reasoned preference judgments.",
       "Performed quality assurance checks to maintain annotation consistency.",
     ],
   },
